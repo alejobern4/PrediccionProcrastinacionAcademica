@@ -1,0 +1,20 @@
+{
+  "historial": [
+    {
+      "fecha": "2026-05-19",
+      "habitos": {
+        "estudio_hoy": false,
+        "sin_distracciones": false,
+        "tarea_entregada": false,
+        "planificaste": false,
+        "sin_estres": false
+      },
+      "score": 0,
+      "total": 5
+    }
+  ],
+  "racha": 1,
+  "ultimo_dia": "2026-05-19",
+  "nombre": "Juan",
+  "nivel": "Medio"
+}
